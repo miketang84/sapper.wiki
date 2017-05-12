@@ -6,7 +6,7 @@ Linux mike-Vostro-3653 4.10.0-20-generic #22-Ubuntu SMP Thu Apr 20 09:22:42 UTC 
 Intel(R) Core(TM) i3-6100 CPU @ 3.70GHz
 4 cores, 8G DDR3
 
-返回 "hello world!"
+return only: "hello world!"
 
 ```
 ==== sapper ====
