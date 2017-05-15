@@ -38,6 +38,8 @@ Transfer/sec:     16.09MB
 ```
 
 Rocket test: added by Mike Tang 05-15  
+return only: "hello world!"
+
 mike@mike-Vostro-3653:~/works2/Rocket/examples/hello_world$ cargo run --release > /dev/null
 ```
 mike@mike-Vostro-3653:~/works2/wrk$ ./wrk -t2 -c100 -d30s http://127.0.0.1:8000
@@ -49,5 +51,23 @@ Running 30s test @ http://127.0.0.1:8000
   918810 requests in 30.10s, 127.93MB read
 Requests/sec:  30525.16
 Transfer/sec:      4.25MB
+
+===========
+
+mike@mike-Vostro-3653:~/works2/Rocket/examples/hello_world$ sudo ROCKET_ENV=prod /home/mike/.cargo/bin/cargo run --release
+    Finished release [optimized] target(s) in 0.0 secs
+     Running `/home/mike/works2/Rocket/target/release/hello_world`
+🚀  Rocket has launched from http://0.0.0.0:80
+
+mike@mike-Vostro-3653:~/works2/wrk$ ./wrk -t2 -c100 -d30s http://127.0.0.1:80
+Running 30s test @ http://127.0.0.1:80
+  2 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    26.09us   68.10us  16.11ms   99.53%
+    Req/Sec   147.01k    19.18k  167.21k    65.00%
+  4389986 requests in 30.03s, 611.25MB read
+Requests/sec: 146172.64
+Transfer/sec:     20.35MB
 ```
 
+Rocket will use all cores to execute at current version.
