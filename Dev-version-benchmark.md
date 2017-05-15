@@ -10,6 +10,8 @@ but following benchmark result only use **single core** now.
 return only: "hello world!"
 
 ```
+mike@mike-Vostro-3653:~/works2/sapper/examples/tiny$ cargo run --release
+
 ==== sapper ====
 mike@mike-Vostro-3653:~/works2/wrk$ ./wrk -t2 -c100 -d30s http://127.0.0.1:1337
 Running 30s test @ http://127.0.0.1:1337
