@@ -11,6 +11,8 @@ return only: "hello world!"
 
 ```
 mike@mike-Vostro-3653:~/works2/sapper/examples/tiny$ cargo run --release
+     Running `target/release/tiny`
+Listening on http://127.0.0.1:1337
 
 ==== sapper ====
 mike@mike-Vostro-3653:~/works2/wrk$ ./wrk -t2 -c100 -d30s http://127.0.0.1:1337
