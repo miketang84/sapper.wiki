@@ -32,3 +32,18 @@ Running 30s test @ http://127.0.0.1:3000
 Requests/sec: 191706.79
 Transfer/sec:     16.09MB
 ```
+
+Rocket test: added by Mike Tang 05-15  
+mike@mike-Vostro-3653:~/works2/Rocket/examples/hello_world$ cargo run --release > /dev/null
+```
+mike@mike-Vostro-3653:~/works2/wrk$ ./wrk -t2 -c100 -d30s http://127.0.0.1:8000
+Running 30s test @ http://127.0.0.1:8000
+  2 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   139.21us  487.65us  35.55ms   98.99%
+    Req/Sec    30.68k     2.27k   33.76k    76.74%
+  918810 requests in 30.10s, 127.93MB read
+Requests/sec:  30525.16
+Transfer/sec:      4.25MB
+```
+
